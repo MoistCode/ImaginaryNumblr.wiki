@@ -1,4 +1,4 @@
-**## MVP List**
+## MVP LIST
 1. Posts form for various post types
 2. Feed
 3. Follows
