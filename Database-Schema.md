@@ -47,7 +47,16 @@
 |Message|Text|Not Null|
 
 ## Notes
+|Column Name|Data Type|Details|
+|-----------|---------|-------|
+|ID|Integer|Not Null, Primary Key|
+|User ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|Note Type|String|Not Null|
 
 ## Reblogs 
-
+|Column Name|Data Type|Details|
+|-----------|---------|-------|
+|ID|Integer|Not Null, Primary Key|
+|Reblogger ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|Blog ID|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
 
