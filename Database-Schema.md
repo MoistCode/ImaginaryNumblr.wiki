@@ -12,8 +12,10 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Body|Text||
 |Author ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|Type|String|Not Null, Options(text, photo, quote, link, audio, video)|
+|Body|Text||
+|Tag(s)|String||
 
 ## Follows 
 |Column Name|Data Type|Details|
