@@ -15,34 +15,50 @@
         blogs: {
           5: {
             id: 5,
-            author_id: 1,
-            type: "photo",
+            author: {
+                id: 1,
+                username: "kingofcows",
+                profile_img_url: "www.kingofcows.com"
+            },
+            blog_type: "photo",
             img_url: "www.imanuploadedphoto.com",
             body: "Here is a photo of PI",
-            current_user_like: false,
+            current_user_likes: false,
             like_count: 83
           }
           7: {
             id: 7,
-            author_id: 9,
-            type: "video",
+            author: {
+                id: 94,
+                username: "moistman91",
+                profile_img_url: "www.sodamnmoist.com"
+            },
+            blog_type: "video",
             video_url: "www.linktovideo.com",
             body: "Seduction by mathematics",
-            current_user_like: false,
+            current_user_likes: false,
             like_count: 1
           }
           10: {
             id: 10,
-            author_id: 7,
-            type: "text",
+            author: {
+                id: 42,
+                username: "redbullman",
+                profile_img_url: "www.givesyouwings.com"
+            },
+            blog_type: "text",
             body: "I am the body of the blog. Insert LaTeX here",
-            current_user_like: true,
+            current_user_likes: true,
             like_count: 92
           },
           13: {
             id: 13,
-            author_id: 62,
-            type: "gif",
+            author: {
+                id: 62,
+                username: "lulz",
+                profile_img_url: "www.lawlcat.com"
+            },
+            blog_type: "gif",
             gif_url: "www.imagiflink.com",
             body: "",
             current_user_like: true,
@@ -56,11 +72,13 @@
       errors: {
         login: ["Incorrect username/password combination"],
         signup: ["Username/password cannot be blank"],
-
+        blog_form: ["Blog image url cannot be blank"]
       },
       session: {
-        id: 10,
-        username: "moistie",
-
+        current_user: {
+            id: 10,
+            username: "moistie",
+            profile_img_url: "www.currentuseravatar.com"
+        }
       }
     }
