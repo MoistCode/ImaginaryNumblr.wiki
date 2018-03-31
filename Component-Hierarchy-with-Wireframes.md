@@ -15,7 +15,7 @@
   * Section 6
 * Footer
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/361vn"><a href="//imgur.com/361vn"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Adsadsa](https://imgur.com/a/361vn)
 
 ### Navigation Bar
 * NavBar
