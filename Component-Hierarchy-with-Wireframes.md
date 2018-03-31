@@ -28,33 +28,27 @@
     * Components:
       * SessionButtonsContainer + SessionsButtons
         * State: Session
+      * SearchBar
+        * State: User Inputs
 **Note**: All other components are rendered inside of MainPage
 
 ### Session Form
 * Session Form Container 
-  * Session Form 
+  * Session Form   
 
-### Dashboard
-* Create Blog Container
-  * Create Blog Index 
-    * Create Blog Item
+### Blog Form
+* Blog Form Container
+  * Blog Form Index 
+
+![Blog Creation](https://i.imgur.com/D3mlpif.png)
+
+### Explore / User Dash
 * Blog Index Container
   * Blog Index
     * Blog Index Item
 
-### Profile
-* Blog Index Container
-  * Blog Index
-    * Blog Index Item
+![User Dash](https://i.imgur.com/1XWi4t9.png)
 
-### Explore
-* Blog Index Container
-  * Blog Index
-    * Blog Index Item
-
-### Create Blog Form
-* Create Blog Form Container
-  * Create Blog Form
-
+![Blog Exploration](https://i.imgur.com/IC1HBOj.png)
 
 
