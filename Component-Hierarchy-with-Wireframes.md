@@ -15,7 +15,7 @@
   * Section 6
 * Footer
 
-![FrontPage](https://imgur.com/tI2eEHl)
+![FrontPage](https://i.imgur.com/tI2eEHl.png)
 
 ### Navigation Bar
 * NavBar
