@@ -1,10 +1,18 @@
 ## ImaginaryNumblr Component Hierarchy
 
-### General
-* App
-  * NavBar
-  * Main Page
-  * Footer 
+### Functional Component Hierarchy
+* Root
+  * App
+    * NavBar
+    * MainPage
+    * Footer 
+
+### Navigation Bar
+* NavBar
+    * Components:
+      * SessionButtonsContainer + SessionsButtons
+        * State: Session
+**Note**: All other components are rendered inside of MainPage
 
 ### Session Form
 * Session Form Container 
