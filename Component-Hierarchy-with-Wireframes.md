@@ -16,8 +16,11 @@
 * Footer
 
 **Note**: Splash page will be using the fullpage.js library. Sections are divided up into how what users will see as they scroll through the front page without being logged in. Each scroll fills the browser with the full view of each section.
+<Enter>
 **Note**: Session buttons will only show up on sections 2-6
+<Enter>
 **Note**: Log In / Sign Up forms will replace the inside of content inside when 'Log In' or 'Sign Up' is clicked
+<Enter>
 
 ![FrontPage](https://i.imgur.com/tI2eEHl.png)
 
