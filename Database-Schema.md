@@ -24,6 +24,7 @@
 |Description|Text||
 |Quote|String||
 |Image Url|String||
+|Gif Url|String||
 |Audio Url|String||
 |Video Url|String||
 |Likes|Integer||
