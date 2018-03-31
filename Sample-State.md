@@ -7,7 +7,7 @@
             id: 1,
             username: "cowman92",
             blog_url: "www.imaginarynumblr/users/1",
-            avatar_img_url: "www.imapicture.com/312",
+            profile_img_url: "www.imapicture.com/312",
             current_user_follow: true,
             follower_count: 324
           }
@@ -36,6 +36,15 @@
             author_id: 7,
             type: "text",
             body: "I am the body of the blog. Insert LaTeX here",
+            current_user_like: true,
+            like_count: 92
+          },
+          13: {
+            id: 13,
+            author_id: 62,
+            type: "gif",
+            gif_url: "www.imagiflink.com",
+            body: "",
             current_user_like: true,
             like_count: 92
           }
