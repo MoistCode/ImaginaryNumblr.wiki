@@ -12,7 +12,7 @@
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
 * Destroying a user will remove all blogs, likes, and follows associated with that user
-
+<Enter>
 ## Blogs
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
@@ -31,6 +31,7 @@
 * Inputs are dependent on type of blog post (i.e., Image type cannot upload an audio url)
 * Validations are also dependent on type (i.e., Image content type cannot have an empty image url)
 * Destroying a blog will remove all likes associated with that blog
+<Enter>
 
 ## Follows 
 |Column Name|Data Type|Details|
@@ -40,6 +41,7 @@
 |Followee ID|Integer|Not Null, Foreign Key(refers to a user), Indexed|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
 ## Likes
 |Column Name|Data Type|Details|
@@ -49,8 +51,10 @@
 |Liked Blog ID|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
 # **Bonus**
+<Enter>
 
 ## Hashtags
 |Column Name|Data Type|Details|
@@ -59,6 +63,7 @@
 |Tag|String|Not Null|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
 ## Hashtaggings 
 |Column Name|Data Type|Details|
@@ -68,6 +73,7 @@
 |Blog ID|Integer|Not Null, Foriegn Key(refres to Blog), Indexed|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
 ## Shares 
 |Column Name|Data Type|Details|
@@ -77,6 +83,7 @@
 |Shared Blog ID|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
 ## Messages
 |Column Name|Data Type|Details|
@@ -88,6 +95,7 @@
 |Message|Text|Not Null|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
 ## Notes
 |Column Name|Data Type|Details|
@@ -97,6 +105,7 @@
 |Note Type|String|Not Null, Options(reblogged, liked)|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
 ## Reblogs 
 |Column Name|Data Type|Details|
@@ -106,4 +115,5 @@
 |Blog ID|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
+<Enter>
 
