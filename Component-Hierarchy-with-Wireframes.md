@@ -15,7 +15,7 @@
   * Section 6
 * Footer
 
-![Adsadsa](https://imgur.com/a/361vn)
+![](https://imgur.com/a/361vn)
 
 ### Navigation Bar
 * NavBar
