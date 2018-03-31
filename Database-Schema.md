@@ -8,7 +8,7 @@
 |Password Digest|String|Not Null|
 |Session Token|String|Not Null, Indexed, Unique|
 |Email|String|Not Null, Indexed, Unique|
-|Profile Picture Image Url|String||
+|Profile Picture Url|String||
 |Created At|Date Time|Not Null|
 |Updated At|Date Time|Not Null|
 * Destroying a user will remove all blogs, likes, and follows associated with that user
