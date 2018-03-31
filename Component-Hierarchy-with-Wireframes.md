@@ -7,6 +7,15 @@
     * MainPage
     * Footer 
 
+### Splash Page
+* NavBar
+* MainPage
+  * Section 1
+  * Section 2-5
+  * Section 6
+* Footer
+![](https://imgur.com/a/361vn)
+
 ### Navigation Bar
 * NavBar
     * Components:
