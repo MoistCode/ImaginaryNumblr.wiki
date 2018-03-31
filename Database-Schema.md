@@ -13,6 +13,7 @@
 |Updated At|Date Time|Not Null|
 * Destroying a user will remove all blogs, likes, and follows associated with that user
 <Enter>
+
 ## Blogs
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
