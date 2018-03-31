@@ -47,8 +47,8 @@
   * Blog Index
     * Blog Index Item
 
-![User Dash](https://i.imgur.com/1XWi4t9.png)
+![User Dash](https://i.imgur.com/1XWi4t9.png)  
 
-          ![Blog Exploration](https://i.imgur.com/IC1HBOj.png)
+![Blog Exploration](https://i.imgur.com/IC1HBOj.png)  
 
 
