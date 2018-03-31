@@ -53,5 +53,5 @@
 ### 7. Production README (0.5 days)
 
 ### Bonuses
-Reblog
-User show page (blog)
+* Reblog
+* User show page (blog)
