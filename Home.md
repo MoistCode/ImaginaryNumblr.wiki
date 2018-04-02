@@ -4,6 +4,7 @@ Welcome to the ImaginaryNumblr wiki!
 # ImaginaryNumblr Proposal 
 
 [ImaginaryNumblr Heroku]() (Lul this link doesn't work 😅 )
+"Where Nerds use Numbers to meet other Nerds"
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
