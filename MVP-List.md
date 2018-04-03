@@ -27,15 +27,17 @@
 ### 4. Feed (2 days)
 * Logged in users can view a feed of blogs posted by followed users
   * Feed also includes user's own blogs
-* Non-logged in users able to see a generic feed
+* Non-logged in users able to see a generic feed on explore page
 * Logged in users are able to view a list of their liked blogs
 * Feed is ordered by recently created blog
+  * Except in explore page
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate feature
 
 ### 5. Follows (2 days)
 * Logged in users are able to follow an existing user
+* Logged in users are unable to follow an already followed user
 * Logged in users are able to unfollow previously followed users
   * Unfollowing a user will remove that users blogs from the current users feed
 * Adequate styling
