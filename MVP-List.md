@@ -9,7 +9,7 @@
 * Logged in users are able to log out
 * Logged in users are able to use features not available to non-logged in users
   * Creating blogs
-  * Liking posts
+  * Liking blogs
 * Able to demo the site using a guest login
   * Automated login
 
