@@ -1,5 +1,5 @@
 ## Sample State
-
+```JavaScript
     {
       entities: {
         users: {
@@ -82,3 +82,4 @@
         }
       }
     }
+```
