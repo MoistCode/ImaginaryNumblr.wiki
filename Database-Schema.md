@@ -11,7 +11,8 @@
 |`profile_picture_url`|String||
 |`created_at`|Date Time|Not Null|
 |`updated_at`|Date Time|Not Null|
-* Destroying a user will remove all blogs, likes, and follows associated with that user
+* Destroying a user will remove all blogs and follows associated with that user
+  * Will transitively remove all likes associated with blogs as well
 <Enter>
 
 ## Blogs
