@@ -6,10 +6,10 @@
           1: {
             id: 1,
             username: "cowman92",
-            blog_url: "www.imaginarynumblr/users/1",
-            profile_img_url: "www.imapicture.com/312",
-            current_user_follow: true,
-            follower_count: 324
+            blogUrl: "www.imaginarynumblr/users/1",
+            profileImageUrl: "www.imapicture.com/312",
+            currentUserFollow: true,
+            followerCount: 324
           }
         },
         blogs: {
@@ -18,51 +18,51 @@
             author: {
                 id: 1,
                 username: "kingofcows",
-                profile_img_url: "www.kingofcows.com"
+                profileImageUrl: "www.kingofcows.com"
             },
-            blog_type: "photo",
-            img_url: "www.imanuploadedphoto.com",
+            blogType: "photo",
+            imageUrl: "www.imanuploadedphoto.com",
             body: "Here is a photo of PI",
-            current_user_likes: false,
-            like_count: 83
+            currentUserLikes: false,
+            likeCount: 83
           }
           7: {
             id: 7,
             author: {
                 id: 94,
                 username: "moistman91",
-                profile_img_url: "www.sodamnmoist.com"
+                profileImageUrl: "www.sodamnmoist.com"
             },
-            blog_type: "video",
-            video_url: "www.linktovideo.com",
+            blogType: "video",
+            videoUrl: "www.linktovideo.com",
             body: "Seduction by mathematics",
-            current_user_likes: false,
-            like_count: 1
+            currentUserLikes: false,
+            likeCount: 1
           }
           10: {
             id: 10,
             author: {
                 id: 42,
                 username: "redbullman",
-                profile_img_url: "www.givesyouwings.com"
+                profileImageUrl: "www.givesyouwings.com"
             },
-            blog_type: "text",
+            blogType: "text",
             body: "I am the body of the blog. Insert LaTeX here",
-            current_user_likes: true,
-            like_count: 92
+            currentUserLikes: true,
+            likeCount: 92
           },
           13: {
             id: 13,
             author: {
                 id: 62,
                 username: "lulz",
-                profile_img_url: "www.lawlcat.com"
+                profileImageUrl: "www.lawlcat.com"
             },
             blog_type: "gif",
-            gif_url: "www.imagiflink.com",
+            gifUrl: "www.imagiflink.com",
             body: "",
-            current_user_like: true,
-            like_count: 92
+            currentUserLikes: true,
+            likeCount: 92
           }
         }
       },
