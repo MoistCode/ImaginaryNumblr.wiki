@@ -15,11 +15,7 @@
         blogs: {
           5: {
             id: 5,
-            author: {
-                id: 1,
-                username: "kingofcows",
-                profileImageUrl: "www.kingofcows.com"
-            },
+            authorId: 1,
             blogType: "photo",
             imageUrl: "www.imanuploadedphoto.com",
             body: "Here is a photo of PI",
@@ -28,11 +24,7 @@
           }
           7: {
             id: 7,
-            author: {
-                id: 94,
-                username: "moistman91",
-                profileImageUrl: "www.sodamnmoist.com"
-            },
+            authorId: 94,
             blogType: "video",
             videoUrl: "www.linktovideo.com",
             body: "Seduction by mathematics",
@@ -41,11 +33,7 @@
           }
           10: {
             id: 10,
-            author: {
-                id: 42,
-                username: "redbullman",
-                profileImageUrl: "www.givesyouwings.com"
-            },
+            authorId: 42,
             blogType: "text",
             body: "I am the body of the blog. Insert LaTeX here",
             currentUserLikes: true,
@@ -53,11 +41,7 @@
           },
           13: {
             id: 13,
-            author: {
-                id: 62,
-                username: "lulz",
-                profileImageUrl: "www.lawlcat.com"
-            },
+            authorId: 62,
             blog_type: "gif",
             gifUrl: "www.imagiflink.com",
             body: "",
