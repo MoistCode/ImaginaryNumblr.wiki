@@ -29,7 +29,7 @@
       * SessionButtonsContainer + SessionsButtons
         * State: Session
       * SearchBar
-        * State: User Inputs
+        * State: User Inputs  
 **Note**: All other components are rendered inside of MainPage
 
 ### Session Form
