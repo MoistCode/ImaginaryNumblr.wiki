@@ -54,8 +54,7 @@
         loading: true/false
       },
       errors: {
-        login: ["Incorrect username/password combination"],
-        signup: ["Username/password cannot be blank"],
+        session: ["Incorrect username/password combination"],
         blog_form: ["Blog image url cannot be blank"]
       },
       session: {
