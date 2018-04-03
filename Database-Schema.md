@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## User  
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
@@ -15,7 +15,7 @@
   * Will transitively remove all likes associated with blogs as well
 <Enter>
 
-## Blog
+## BlogPost  
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
@@ -35,7 +35,7 @@
 * Destroying a blog will remove all likes associated with that blog
 <Enter>
 
-## Follows 
+## Follow  
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
@@ -45,7 +45,7 @@
 |`updated_at`|Date Time|Not Null|
 <Enter>
 
-## Likes
+## Like  
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
