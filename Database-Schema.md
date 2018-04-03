@@ -15,7 +15,7 @@
   * Will transitively remove all likes associated with blogs as well
 <Enter>
 
-## Blogs
+## Blog
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
