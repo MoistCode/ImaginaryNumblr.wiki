@@ -7,9 +7,6 @@
 * Able to create a new account with valid inputs
 * Able to log into the site with an existing user by providing the correct credentials
 * Logged in users are able to log out
-* Logged in users are able to use features not available to non-logged in users
-  * Creating blogs
-  * Liking blogs
 * Able to demo the site using a guest login
   * Automated login
 
