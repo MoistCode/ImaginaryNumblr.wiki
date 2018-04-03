@@ -24,14 +24,10 @@
 |`title`|String||
 |`description`|Text||
 |`quote`|String||
-|`image_url`|String||
-|`gif_url`|String||
-|`audio_url`|String||
-|`video_url`|String||
+|`has_attached_file`|String||
 |`created_at`|Date Time|Not Null|
 |`updated_at`|Date Time|Not Null|
-* Inputs are dependent on `content_type` (i.e., Image type cannot upload an audio url)
-* Validations are also dependent on `content_type` (i.e., Image content type cannot have an empty image url)
+* `has_attached_file` content type will be validated via `validates_attachment_content_type`
 * Destroying a blog will remove all likes associated with that blog
 <Enter>
 
