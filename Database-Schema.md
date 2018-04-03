@@ -29,8 +29,8 @@
 |`video_url`|String||
 |`created_at`|Date Time|Not Null|
 |`updated_at`|Date Time|Not Null|
-* Inputs are dependent on type of blog post (i.e., Image type cannot upload an audio url)
-* Validations are also dependent on type (i.e., Image content type cannot have an empty image url)
+* Inputs are dependent on `content_type` (i.e., Image type cannot upload an audio url)
+* Validations are also dependent on `content_type` (i.e., Image content type cannot have an empty image url)
 * Destroying a blog will remove all likes associated with that blog
 <Enter>
 
