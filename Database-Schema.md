@@ -1,16 +1,16 @@
 # Database Schema
-`monkey`
+
 ## Users
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Username|String|Not Null, Indexed, Unique|
-|Password Digest|String|Not Null|
-|Session Token|String|Not Null, Indexed, Unique|
-|Email|String|Not Null, Indexed, Unique|
-|Profile Picture Url|String||
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`username`|String|Not Null, Indexed, Unique|
+|`password_digest`|String|Not Null|
+|`session_token`|String|Not Null, Indexed, Unique|
+|`email`|String|Not Null, Indexed, Unique|
+|`profile_picture_url`|String||
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 * Destroying a user will remove all blogs, likes, and follows associated with that user
 <Enter>
 
@@ -18,18 +18,17 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Author ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Content Type|String|Not Null, Options(text, quote, image, audio, video)|
-|Title|String||
-|Description|Text||
-|Quote|String||
-|Image Url|String||
-|Gif Url|String||
-|Audio Url|String||
-|Video Url|String||
-|Likes|Integer||
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`author_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`content_type`|String|Not Null, Options(text, quote, image, audio, video)|
+|`title`|String||
+|`description`|Text||
+|`quote`|String||
+|`image_url`|String||
+|`gif_url`|String||
+|`audio_url`|String||
+|`video_url`|String||
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 * Inputs are dependent on type of blog post (i.e., Image type cannot upload an audio url)
 * Validations are also dependent on type (i.e., Image content type cannot have an empty image url)
 * Destroying a blog will remove all likes associated with that blog
@@ -39,20 +38,20 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Follower ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Followee ID|Integer|Not Null, Foreign Key(refers to a user), Indexed|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`follower_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`followee_id`|Integer|Not Null, Foreign Key(refers to a user), Indexed|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
 ## Likes
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Liker ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Liked Blog ID|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`liker_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`liked_blog_id`|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
 # **Bonus**
@@ -62,60 +61,60 @@
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Tag|String|Not Null|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`tag`|String|Not Null|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
 ## Hashtaggings 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Tag ID|Integer|Not Null, Foreign Key(refers to Hashtag), Indexed|
-|Blog ID|Integer|Not Null, Foriegn Key(refres to Blog), Indexed|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`tag_id`|Integer|Not Null, Foreign Key(refers to Hashtag), Indexed|
+|`blog_id`|Integer|Not Null, Foriegn Key(refres to Blog), Indexed|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
 ## Shares 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Sharer ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Shared Blog ID|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`sharer_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`shared_blog_id`|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
 ## Messages
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Receiver ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Sender ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Subject|String|Not Null|
-|Message|Text|Not Null|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`receiver_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`sender_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`subject`|String|Not Null|
+|`message`|Text|Not Null|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
 ## Notes
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|User ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Note Type|String|Not Null, Options(reblogged, liked)|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`user_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`note_type`|String|Not Null, Options(reblogged, liked)|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
 ## Reblogs 
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |ID|Integer|Not Null, Primary Key|
-|Reblogger ID|Integer|Not Null, Foreign Key(refers to a User), Indexed|
-|Blog ID|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
-|Created At|Date Time|Not Null|
-|Updated At|Date Time|Not Null|
+|`reblogger_id`|Integer|Not Null, Foreign Key(refers to a User), Indexed|
+|`blog_id`|Integer|Not Null, Foreign Key(refers to a Blog), Indexed|
+|`created_at`|Date Time|Not Null|
+|`updated_at`|Date Time|Not Null|
 <Enter>
 
