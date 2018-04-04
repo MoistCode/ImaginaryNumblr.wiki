@@ -3,7 +3,7 @@ Welcome to the ImaginaryNumblr wiki!
 
 # ImaginaryNumblr Proposal 
 
-[ImaginaryNumblr Heroku](https://imaginarynumblr.herokuapp.com/#/)  
+[ImaginaryNumblr](https://imaginarynumblr.herokuapp.com/#/)  
 "Where Nerds use Numbers to meet other Nerds"
 
 + [MVP List](mvp-list)
